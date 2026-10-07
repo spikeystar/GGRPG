@@ -1,4 +1,4 @@
-[gd_scene load_steps=41 format=2]
+[gd_scene load_steps=44 format=2]
 
 [ext_resource path="res://Assets/General/Tiles/Flowers/Tall Grass A.png" type="Texture" id=1]
 [ext_resource path="res://Assets/General/Backgrounds/Teal BCKGD.jpg" type="Texture" id=2]
@@ -16,12 +16,15 @@
 [ext_resource path="res://Assets/Kugi Canyon/Spikes B.png" type="Texture" id=14]
 [ext_resource path="res://Assets/General/Tiles/Grass Tile.png" type="Texture" id=15]
 [ext_resource path="res://Assets/Cherry Trail/Clover Tile A.png" type="Texture" id=16]
-[ext_resource path="res://Assets/General/box.png" type="Texture" id=17]
+[ext_resource path="res://Assets/Treasure Way/L_Ledge.png" type="Texture" id=17]
 [ext_resource path="res://Assets/General/Tiles/Flowers/Deep Blue Flower.png" type="Texture" id=18]
 [ext_resource path="res://Assets/General/Tiles/Flowers/Red Flower A.png" type="Texture" id=19]
 [ext_resource path="res://Assets/General/Tiles/Canyon Tile.png" type="Texture" id=20]
 [ext_resource path="res://Assets/General/Tiles/Flowers/Red Flower B.png" type="Texture" id=21]
+[ext_resource path="res://Assets/Treasure Way/Dark_Box.png" type="Texture" id=22]
 [ext_resource path="res://Assets/General/Tiles/Flowers/Dandelion B.png" type="Texture" id=23]
+[ext_resource path="res://Assets/Treasure Way/S_Ledge.png" type="Texture" id=24]
+[ext_resource path="res://Assets/Treasure Way/M_Ledge.png" type="Texture" id=25]
 [ext_resource path="res://Assets/General/Tiles/Orange Grass Tile.png" type="Texture" id=26]
 [ext_resource path="res://Assets/Kugi Canyon/Spikes C.png" type="Texture" id=28]
 [ext_resource path="res://Assets/Kugi Canyon/Spikes A.png" type="Texture" id=29]
@@ -761,9 +764,73 @@ __meta__ = {
 }
 tile_size = Vector2( 62, 30 )
 grid_size = Vector2( 0.76, 0.77 )
+texture = ExtResource( 22 )
+texture_scale = Vector2( 0.82, 0.82 )
+texture_offset = Vector2( 0, 3 )
+height = 28.0
+depth_test_offset = Vector3( 0, 500, 0 )
+preview_collision_box = false
+
+[node name="L Ledge" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
+position = Vector2( -11, -197 )
+__meta__ = {
+"_editor_description_": ""
+}
+tile_size = Vector2( 100, 35 )
+grid_size = Vector2( 2.45, 1.9 )
 texture = ExtResource( 17 )
-texture_scale = Vector2( 0.8, 0.8 )
-texture_offset = Vector2( 0, 15 )
+texture_offset = Vector2( -1, 8 )
+height = 110.0
+preview_collision_box = false
+
+[node name="L Ledge2" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
+position = Vector2( -8, -288 )
+__meta__ = {
+"_editor_description_": ""
+}
+tile_size = Vector2( 100, 35 )
+grid_size = Vector2( 2.45, 1.9 )
+texture = ExtResource( 17 )
+texture_offset = Vector2( -1, 8 )
+height = 110.0
+preview_collision_box = false
+
+[node name="M Ledge" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
+position = Vector2( -118, -190 )
+__meta__ = {
+"_editor_description_": ""
+}
+tile_size = Vector2( 64, 27 )
+grid_size = Vector2( 2.45, 2.3 )
+texture = ExtResource( 25 )
+texture_scale = Vector2( 0.97, 0.95 )
+texture_offset = Vector2( -2, 22 )
+height = 90.0
+preview_collision_box = false
+
+[node name="S Ledge" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
+position = Vector2( -192, -163 )
+__meta__ = {
+"_editor_description_": ""
+}
+tile_size = Vector2( 64, 27 )
+grid_size = Vector2( 2, 1.9 )
+texture = ExtResource( 24 )
+texture_scale = Vector2( 0.95, 0.95 )
+texture_offset = Vector2( 0, 13 )
+height = 65.0
+preview_collision_box = false
+
+[node name="Box2" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
+position = Vector2( -129, -317 )
+__meta__ = {
+"_editor_description_": ""
+}
+tile_size = Vector2( 62, 30 )
+grid_size = Vector2( 0.76, 0.77 )
+texture = ExtResource( 22 )
+texture_scale = Vector2( 0.82, 0.82 )
+texture_offset = Vector2( 0, 3 )
 height = 28.0
 depth_test_offset = Vector3( 0, 500, 0 )
 preview_collision_box = false
