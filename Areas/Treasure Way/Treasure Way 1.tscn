@@ -1,4 +1,4 @@
-[gd_scene load_steps=44 format=2]
+[gd_scene load_steps=52 format=2]
 
 [ext_resource path="res://Assets/General/Tiles/Flowers/Tall Grass A.png" type="Texture" id=1]
 [ext_resource path="res://Assets/General/Backgrounds/Teal BCKGD.jpg" type="Texture" id=2]
@@ -16,7 +16,7 @@
 [ext_resource path="res://Assets/Kugi Canyon/Spikes B.png" type="Texture" id=14]
 [ext_resource path="res://Assets/General/Tiles/Grass Tile.png" type="Texture" id=15]
 [ext_resource path="res://Assets/Cherry Trail/Clover Tile A.png" type="Texture" id=16]
-[ext_resource path="res://Assets/Treasure Way/L_Ledge.png" type="Texture" id=17]
+[ext_resource path="res://Assets/Treasure Way/L_Ledge_B.png" type="Texture" id=17]
 [ext_resource path="res://Assets/General/Tiles/Flowers/Deep Blue Flower.png" type="Texture" id=18]
 [ext_resource path="res://Assets/General/Tiles/Flowers/Red Flower A.png" type="Texture" id=19]
 [ext_resource path="res://Assets/General/Tiles/Canyon Tile.png" type="Texture" id=20]
@@ -26,6 +26,7 @@
 [ext_resource path="res://Assets/Treasure Way/S_Ledge.png" type="Texture" id=24]
 [ext_resource path="res://Assets/Treasure Way/M_Ledge.png" type="Texture" id=25]
 [ext_resource path="res://Assets/General/Tiles/Orange Grass Tile.png" type="Texture" id=26]
+[ext_resource path="res://Assets/Treasure Way/Deco_Ledge_A.png" type="Texture" id=27]
 [ext_resource path="res://Assets/Kugi Canyon/Spikes C.png" type="Texture" id=28]
 [ext_resource path="res://Assets/Kugi Canyon/Spikes A.png" type="Texture" id=29]
 [ext_resource path="res://Assets/Cherry Trail/Clover Tile B.png" type="Texture" id=30]
@@ -33,7 +34,14 @@
 [ext_resource path="res://Assets/Pivot Town/Orange Brick B.png" type="Texture" id=32]
 [ext_resource path="res://Assets/General/Tiles/Flowers/Tall Grass B.png" type="Texture" id=33]
 [ext_resource path="res://Assets/General/Tiles/Flowers/Dandelion A.png" type="Texture" id=34]
+[ext_resource path="res://Assets/Treasure Way/Foliage_C.png" type="Texture" id=35]
+[ext_resource path="res://Assets/Treasure Way/Foliage_A.png" type="Texture" id=36]
+[ext_resource path="res://Assets/Treasure Way/Foliage_D.png" type="Texture" id=37]
+[ext_resource path="res://Scripts/Rendering/DepthTestCharacterSprite.gd" type="Script" id=38]
+[ext_resource path="res://Assets/Treasure Way/Plant_C.png" type="Texture" id=39]
+[ext_resource path="res://Assets/Treasure Way/Plant_A.png" type="Texture" id=40]
 [ext_resource path="res://Objects/Collision/NavmeshLayer.tscn" type="PackedScene" id=41]
+[ext_resource path="res://Assets/Treasure Way/Plant_B.png" type="Texture" id=42]
 [ext_resource path="res://Objects/Collision/Navmesh.tscn" type="PackedScene" id=43]
 [ext_resource path="res://Objects/SceneTransition/Doorway.tscn" type="PackedScene" id=45]
 [ext_resource path="res://Assets/Present Box/PresentBase.tscn" type="PackedScene" id=46]
@@ -702,9 +710,45 @@ script = ExtResource( 11 )
 z_index = -20
 
 [node name="TealBckgd" type="Sprite" parent="YSort/Background"]
-position = Vector2( 14, -145 )
-scale = Vector2( -0.758, 0.575388 )
+position = Vector2( -3, -124 )
+scale = Vector2( -1.04078, 0.751396 )
 texture = ExtResource( 2 )
+
+[node name="Foliage_C" type="Sprite" parent="YSort/Background"]
+modulate = Color( 1, 0.988235, 0.968627, 1 )
+position = Vector2( -58, -317 )
+scale = Vector2( 2.5, 2.5 )
+texture = ExtResource( 35 )
+
+[node name="Foliage_C5" type="Sprite" parent="YSort/Background"]
+modulate = Color( 1, 0.988235, 0.968627, 1 )
+position = Vector2( -441, -235 )
+scale = Vector2( 2.5, 2.5 )
+texture = ExtResource( 35 )
+
+[node name="Foliage_C2" type="Sprite" parent="YSort/Background"]
+modulate = Color( 1, 0.988235, 0.968627, 1 )
+position = Vector2( -179, -187 )
+scale = Vector2( 2.5, 2.5 )
+texture = ExtResource( 37 )
+
+[node name="Foliage_C4" type="Sprite" parent="YSort/Background"]
+modulate = Color( 1, 0.988235, 0.968627, 1 )
+position = Vector2( -314, -163 )
+scale = Vector2( 2.5, 2.5 )
+texture = ExtResource( 37 )
+
+[node name="Foliage_C3" type="Sprite" parent="YSort/Background"]
+modulate = Color( 1, 0.988235, 0.968627, 1 )
+position = Vector2( 61, -419 )
+scale = Vector2( 2.5, 2.5 )
+texture = ExtResource( 37 )
+
+[node name="Foliage_C6" type="Sprite" parent="YSort/Background"]
+modulate = Color( 1, 0.988235, 0.968627, 1 )
+position = Vector2( -584, -273 )
+scale = Vector2( 2.5, 2.5 )
+texture = ExtResource( 37 )
 
 [node name="Floor" type="Node2D" parent="YSort"]
 z_index = -10
@@ -716,7 +760,7 @@ tile_set = SubResource( 4 )
 cell_size = Vector2( 62, 22 )
 centered_textures = true
 format = 1
-tile_data = PoolIntArray( -786443, 19, 0, -786442, 19, 0, -786441, 19, 0, -786440, 19, 0, -786439, 19, 0, -786438, 19, 0, -786437, 19, 0, -786436, 19, 0, -786435, 19, 0, -786434, 19, 0, -786433, 19, 0, -720908, 19, 0, -720907, 19, 0, -720906, 19, 0, -720905, 19, 0, -720904, 19, 0, -720903, 19, 0, -720902, 19, 0, -720901, 19, 0, -720900, 19, 0, -720899, 19, 0, -720898, 19, 0, -720897, 19, 0, -786432, 19, 0, -655372, 19, 0, -655371, 19, 0, -655370, 19, 0, -655369, 19, 0, -655368, 19, 0, -655367, 19, 0, -655366, 19, 0, -655365, 19, 0, -655364, 19, 0, -655363, 19, 0, -655362, 19, 0, -655361, 19, 0, -720896, 19, 0, -720895, 19, 0, -589836, 19, 0, -589835, 19, 0, -589834, 19, 0, -589833, 19, 0, -589832, 19, 0, -589831, 19, 0, -589830, 19, 0, -589829, 19, 0, -589828, 19, 0, -589827, 19, 0, -589826, 19, 0, -589825, 19, 0, -655360, 19, 0, -655359, 19, 0, -655358, 19, 0, -524300, 19, 0, -524299, 19, 0, -524298, 19, 0, -524297, 19, 0, -524296, 19, 0, -524295, 19, 0, -524294, 19, 0, -524293, 19, 0, -524292, 19, 0, -524291, 19, 0, -524290, 19, 0, -524289, 19, 0, -589824, 19, 0, -589823, 19, 0, -589822, 19, 0, -589821, 19, 0, -458764, 19, 0, -458763, 19, 0, -458762, 19, 0, -458761, 19, 0, -458760, 19, 0, -458759, 19, 0, -458758, 19, 0, -458757, 19, 0, -458756, 19, 0, -458755, 19, 0, -458754, 19, 0, -458753, 19, 0, -524288, 19, 0, -524287, 19, 0, -524286, 19, 0, -524285, 19, 0, -524284, 19, 0, -393228, 19, 0, -393227, 19, 0, -393226, 19, 0, -393225, 19, 0, -393224, 19, 0, -393223, 19, 0, -393222, 19, 0, -393221, 19, 0, -393220, 19, 0, -393219, 19, 0, -393218, 19, 0, -393217, 19, 0, -458752, 19, 0, -458751, 19, 0, -458750, 19, 0, -458749, 19, 0, -458748, 19, 0, -458747, 19, 0, -327692, 19, 0, -327691, 19, 0, -327690, 19, 0, -327689, 19, 0, -327688, 19, 0, -327687, 19, 0, -327686, 19, 0, -327685, 19, 0, -327684, 19, 0, -327683, 19, 0, -327682, 19, 0, -327681, 19, 0, -393216, 19, 0, -393215, 19, 0, -393214, 19, 0, -393213, 19, 0, -393212, 19, 0, -393211, 19, 0, -262156, 19, 0, -262155, 19, 0, -262154, 19, 0, -262153, 19, 0, -262152, 19, 0, -262151, 19, 0, -262150, 19, 0, -262149, 19, 0, -262148, 19, 0, -262147, 19, 0, -262146, 19, 0, -262145, 19, 0, -327680, 19, 0, -327679, 19, 0, -327678, 19, 0, -327677, 19, 0, -327676, 19, 0, -327675, 19, 0, -196620, 19, 0, -196619, 19, 0, -196618, 19, 0, -196617, 19, 0, -196616, 19, 0, -196615, 19, 0, -196614, 19, 0, -196613, 19, 0, -196612, 19, 0, -196611, 19, 0, -196610, 19, 0, -196609, 19, 0, -262144, 19, 0, -262143, 19, 0, -262142, 19, 0, -262141, 19, 0, -262140, 19, 0, -262139, 19, 0, -131084, 19, 0, -131083, 19, 0, -131082, 19, 0, -131081, 19, 0, -131080, 19, 0, -131079, 19, 0, -131078, 19, 0, -131077, 19, 0, -131076, 19, 0, -131075, 19, 0, -131074, 19, 0, -131073, 19, 0, -196608, 19, 0, -196607, 19, 0, -196606, 19, 0, -196605, 19, 0, -196604, 19, 0, -196603, 19, 0, -65548, 19, 0, -65547, 19, 0, -65546, 19, 0, -65545, 19, 0, -65544, 19, 0, -65543, 19, 0, -65542, 19, 0, -65541, 19, 0, -65540, 19, 0, -65539, 19, 0, -65538, 19, 0, -65537, 19, 0, -131072, 19, 0, -131071, 19, 0, -131070, 19, 0, -131069, 19, 0, -131068, 19, 0, -131067, 19, 0, -12, 19, 0, -11, 19, 0, -10, 19, 0, -9, 19, 0, -8, 19, 0, -7, 19, 0, -6, 19, 0, -5, 19, 0, -4, 19, 0, -3, 19, 0, -2, 19, 0, -1, 19, 0, -65536, 19, 0, -65535, 19, 0, -65534, 19, 0, -65533, 19, 0, -65532, 19, 0, -65531, 19, 0, 65525, 19, 0, 65526, 19, 0, 65527, 19, 0, 65528, 19, 0, 65529, 19, 0, 65530, 19, 0, 65531, 19, 0, 65532, 19, 0, 65533, 19, 0, 65534, 19, 0, 65535, 19, 0, 0, 19, 0, 1, 19, 0, 2, 19, 0, 3, 19, 0, 4, 19, 0, 5, 19, 0, 131061, 19, 0, 131062, 19, 0, 131063, 19, 0, 131064, 19, 0, 131065, 19, 0, 131066, 19, 0, 131067, 19, 0, 131068, 19, 0, 131069, 19, 0, 131070, 19, 0, 131071, 19, 0, 65536, 19, 0, 65537, 19, 0, 65538, 19, 0, 65539, 19, 0, 65540, 19, 0, 65541, 19, 0, 196598, 19, 0, 196599, 19, 0, 196600, 19, 0, 196601, 19, 0, 196602, 19, 0, 196603, 19, 0, 196604, 19, 0, 196605, 19, 0, 196606, 19, 0, 196607, 19, 0, 131072, 19, 0, 131073, 19, 0, 131074, 19, 0, 131075, 19, 0, 131076, 19, 0, 131077, 19, 0, 262135, 19, 0, 262136, 19, 0, 262137, 19, 0, 262138, 19, 0, 262139, 19, 0, 262140, 19, 0, 262141, 19, 0, 262142, 19, 0, 262143, 19, 0, 196608, 19, 0, 196609, 19, 0, 196610, 19, 0, 196611, 19, 0, 196612, 19, 0, 196613, 19, 0, 327672, 19, 0, 327673, 19, 0, 327674, 19, 0, 327675, 19, 0, 327676, 19, 0, 327677, 19, 0, 327678, 19, 0, 327679, 19, 0, 262144, 19, 0, 262145, 19, 0, 262146, 19, 0, 262147, 19, 0, 262148, 19, 0, 262149, 19, 0, 393209, 19, 0, 393210, 19, 0, 393211, 19, 0, 393212, 19, 0, 393213, 19, 0, 393214, 19, 0, 393215, 19, 0, 327680, 19, 0, 327681, 19, 0, 327682, 19, 0, 327683, 19, 0, 327684, 19, 0 )
+tile_data = PoolIntArray( -1245192, 19, 0, -1245191, 19, 0, -1245190, 19, 0, -1179656, 19, 0, -1179655, 19, 0, -1179654, 19, 0, -1114120, 19, 0, -1114119, 19, 0, -1114118, 19, 0, -1048587, 19, 0, -1048586, 19, 0, -1048585, 19, 0, -1048584, 19, 0, -1048583, 19, 0, -1048582, 19, 0, -1048581, 19, 0, -1048580, 19, 0, -1048579, 19, 0, -1048578, 19, 0, -1048577, 19, 0, -983052, 19, 0, -983051, 19, 0, -983050, 19, 0, -983049, 19, 0, -983048, 19, 0, -983047, 19, 0, -983046, 19, 0, -983045, 19, 0, -983044, 19, 0, -983043, 19, 0, -983042, 19, 0, -983041, 19, 0, -1048576, 19, 0, -917516, 19, 0, -917515, 19, 0, -917514, 19, 0, -917513, 19, 0, -917512, 19, 0, -917511, 19, 0, -917510, 19, 0, -917509, 19, 0, -917508, 19, 0, -917507, 19, 0, -917506, 19, 0, -917505, 19, 0, -983040, 19, 0, -983039, 19, 0, -851980, 19, 0, -851979, 19, 0, -851978, 19, 0, -851977, 19, 0, -851976, 19, 0, -851975, 19, 0, -851974, 19, 0, -851973, 19, 0, -851972, 19, 0, -851971, 19, 0, -851970, 19, 0, -851969, 19, 0, -917504, 19, 0, -917503, 19, 0, -917502, 19, 0, -786443, 19, 0, -786442, 19, 0, -786441, 19, 0, -786440, 19, 0, -786439, 19, 0, -786438, 19, 0, -786437, 19, 0, -786436, 19, 0, -786435, 19, 0, -786434, 19, 0, -786433, 19, 0, -851968, 19, 0, -851966, 19, 0, -851965, 19, 0, -720908, 19, 0, -720907, 19, 0, -720906, 19, 0, -720905, 19, 0, -720904, 19, 0, -720903, 19, 0, -720902, 19, 0, -720901, 19, 0, -720900, 19, 0, -720899, 19, 0, -720898, 19, 0, -720897, 19, 0, -786432, 19, 0, -786429, 19, 0, -786428, 19, 0, -655372, 19, 0, -655371, 19, 0, -655370, 19, 0, -655369, 19, 0, -655368, 19, 0, -655367, 19, 0, -655366, 19, 0, -655365, 19, 0, -655364, 19, 0, -655363, 19, 0, -655362, 19, 0, -655361, 19, 0, -720896, 19, 0, -720895, 19, 0, -720892, 19, 0, -589836, 19, 0, -589835, 19, 0, -589834, 19, 0, -589833, 19, 0, -589832, 19, 0, -589831, 19, 0, -589830, 19, 0, -589829, 19, 0, -589828, 19, 0, -589827, 19, 0, -589826, 19, 0, -589825, 19, 0, -655360, 19, 0, -655359, 19, 0, -655358, 19, 0, -655355, 19, 0, -524300, 19, 0, -524299, 19, 0, -524298, 19, 0, -524297, 19, 0, -524296, 19, 0, -524295, 19, 0, -524294, 19, 0, -524293, 19, 0, -524292, 19, 0, -524291, 19, 0, -524290, 19, 0, -524289, 19, 0, -589824, 19, 0, -589823, 19, 0, -589822, 19, 0, -589821, 19, 0, -589819, 19, 0, -458764, 19, 0, -458763, 19, 0, -458762, 19, 0, -458761, 19, 0, -458760, 19, 0, -458759, 19, 0, -458758, 19, 0, -458757, 19, 0, -458756, 19, 0, -458755, 19, 0, -458754, 19, 0, -458753, 19, 0, -524288, 19, 0, -524287, 19, 0, -524286, 19, 0, -524285, 19, 0, -524284, 19, 0, -524283, 19, 0, -393228, 19, 0, -393227, 19, 0, -393226, 19, 0, -393225, 19, 0, -393224, 19, 0, -393223, 19, 0, -393222, 19, 0, -393221, 19, 0, -393220, 19, 0, -393219, 19, 0, -393218, 19, 0, -393217, 19, 0, -458752, 19, 0, -458751, 19, 0, -458750, 19, 0, -458749, 19, 0, -458748, 19, 0, -458747, 19, 0, -458746, 19, 0, -327692, 19, 0, -327691, 19, 0, -327690, 19, 0, -327689, 19, 0, -327688, 19, 0, -327687, 19, 0, -327686, 19, 0, -327685, 19, 0, -327684, 19, 0, -327683, 19, 0, -327682, 19, 0, -327681, 19, 0, -393216, 19, 0, -393215, 19, 0, -393214, 19, 0, -393213, 19, 0, -393212, 19, 0, -393211, 19, 0, -393210, 19, 0, -262156, 19, 0, -262155, 19, 0, -262154, 19, 0, -262153, 19, 0, -262152, 19, 0, -262151, 19, 0, -262150, 19, 0, -262149, 19, 0, -262148, 19, 0, -262147, 19, 0, -262146, 19, 0, -262145, 19, 0, -327680, 19, 0, -327679, 19, 0, -327678, 19, 0, -327677, 19, 0, -327676, 19, 0, -327675, 19, 0, -327674, 19, 0, -196620, 19, 0, -196619, 19, 0, -196618, 19, 0, -196617, 19, 0, -196616, 19, 0, -196615, 19, 0, -196614, 19, 0, -196613, 19, 0, -196612, 19, 0, -196611, 19, 0, -196610, 19, 0, -196609, 19, 0, -262144, 19, 0, -262143, 19, 0, -262142, 19, 0, -262141, 19, 0, -262140, 19, 0, -262139, 19, 0, -262138, 19, 0, -131084, 19, 0, -131083, 19, 0, -131082, 19, 0, -131081, 19, 0, -131080, 19, 0, -131079, 19, 0, -131078, 19, 0, -131077, 19, 0, -131076, 19, 0, -131075, 19, 0, -131074, 19, 0, -131073, 19, 0, -196608, 19, 0, -196607, 19, 0, -196606, 19, 0, -196605, 19, 0, -196604, 19, 0, -196603, 19, 0, -196602, 19, 0, -65548, 19, 0, -65547, 19, 0, -65546, 19, 0, -65545, 19, 0, -65544, 19, 0, -65543, 19, 0, -65542, 19, 0, -65541, 19, 0, -65540, 19, 0, -65539, 19, 0, -65538, 19, 0, -65537, 19, 0, -131072, 19, 0, -131071, 19, 0, -131070, 19, 0, -131069, 19, 0, -131068, 19, 0, -131067, 19, 0, -131066, 19, 0, -12, 19, 0, -11, 19, 0, -10, 19, 0, -9, 19, 0, -8, 19, 0, -7, 19, 0, -6, 19, 0, -5, 19, 0, -4, 19, 0, -3, 19, 0, -2, 19, 0, -1, 19, 0, -65536, 19, 0, -65535, 19, 0, -65534, 19, 0, -65533, 19, 0, -65532, 19, 0, -65531, 19, 0, -65530, 19, 0, 65524, 19, 0, 65525, 19, 0, 65526, 19, 0, 65527, 19, 0, 65528, 19, 0, 65529, 19, 0, 65530, 19, 0, 65531, 19, 0, 65532, 19, 0, 65533, 19, 0, 65534, 19, 0, 65535, 19, 0, 0, 19, 0, 1, 19, 0, 2, 19, 0, 3, 19, 0, 4, 19, 0, 5, 19, 0, 6, 19, 0, 131060, 19, 0, 131061, 19, 0, 131062, 19, 0, 131063, 19, 0, 131064, 19, 0, 131065, 19, 0, 131066, 19, 0, 131067, 19, 0, 131068, 19, 0, 131069, 19, 0, 131070, 19, 0, 131071, 19, 0, 65536, 19, 0, 65537, 19, 0, 65538, 19, 0, 65539, 19, 0, 65540, 19, 0, 65541, 19, 0, 65542, 19, 0, 196596, 19, 0, 196597, 19, 0, 196598, 19, 0, 196599, 19, 0, 196600, 19, 0, 196601, 19, 0, 196602, 19, 0, 196603, 19, 0, 196604, 19, 0, 196605, 19, 0, 196606, 19, 0, 196607, 19, 0, 131072, 19, 0, 131073, 19, 0, 131074, 19, 0, 131075, 19, 0, 131076, 19, 0, 131077, 19, 0, 131078, 19, 0, 262132, 19, 0, 262133, 19, 0, 262134, 19, 0, 262135, 19, 0, 262136, 19, 0, 262137, 19, 0, 262138, 19, 0, 262139, 19, 0, 262140, 19, 0, 262141, 19, 0, 262142, 19, 0, 262143, 19, 0, 196608, 19, 0, 196609, 19, 0, 196610, 19, 0, 196611, 19, 0, 196612, 19, 0, 196613, 19, 0, 196614, 19, 0, 327668, 19, 0, 327669, 19, 0, 327670, 19, 0, 327671, 19, 0, 327672, 19, 0, 327673, 19, 0, 327674, 19, 0, 327675, 19, 0, 327676, 19, 0, 327677, 19, 0, 327678, 19, 0, 327679, 19, 0, 262144, 19, 0, 262145, 19, 0, 262146, 19, 0, 262147, 19, 0, 262148, 19, 0, 262149, 19, 0, 262150, 19, 0, 393204, 19, 0, 393205, 19, 0, 393206, 19, 0, 393207, 19, 0, 393208, 19, 0, 393209, 19, 0, 393210, 19, 0, 393211, 19, 0, 393212, 19, 0, 393213, 19, 0, 393214, 19, 0, 393215, 19, 0, 327680, 19, 0, 327681, 19, 0, 327682, 19, 0, 327683, 19, 0, 327684, 19, 0, 327685, 19, 0, 327686, 19, 0, 458741, 19, 0, 458742, 19, 0, 458743, 19, 0, 458744, 19, 0, 458745, 19, 0, 458746, 19, 0, 458747, 19, 0, 458748, 19, 0, 458749, 19, 0, 458750, 19, 0, 458751, 19, 0, 393216, 19, 0, 393217, 19, 0, 393218, 19, 0, 393219, 19, 0, 393220, 19, 0, 393221, 19, 0, 393222, 19, 0, 524278, 19, 0, 524279, 19, 0, 524280, 19, 0, 524281, 19, 0, 524282, 19, 0, 524283, 19, 0, 524284, 19, 0, 524285, 19, 0, 524286, 19, 0, 524287, 19, 0, 458752, 19, 0, 458753, 19, 0, 458754, 19, 0, 458755, 19, 0, 458756, 19, 0, 458757, 19, 0, 458758, 19, 0, 589815, 19, 0, 589816, 19, 0, 589817, 19, 0, 589818, 19, 0, 589819, 19, 0, 589820, 19, 0, 589821, 19, 0, 589822, 19, 0, 589823, 19, 0, 524288, 19, 0, 524289, 19, 0, 524290, 19, 0, 524291, 19, 0, 524292, 19, 0, 524293, 19, 0, 524294, 19, 0, 655352, 19, 0, 655353, 19, 0, 655354, 19, 0, 655355, 19, 0, 655356, 19, 0, 655357, 19, 0, 655358, 19, 0, 655359, 19, 0, 589824, 19, 0, 589825, 19, 0, 589826, 19, 0, 589827, 19, 0, 589828, 19, 0, 589829, 19, 0, 589830, 19, 0, 720889, 19, 0, 720890, 19, 0, 720891, 19, 0, 720892, 19, 0, 720893, 19, 0, 720894, 19, 0, 720895, 19, 0, 655360, 19, 0, 655361, 19, 0, 655362, 19, 0, 655363, 19, 0, 655364, 19, 0, 655365, 19, 0, 655366, 19, 0, 786426, 19, 0, 786427, 19, 0, 786428, 19, 0, 786429, 19, 0, 786430, 19, 0, 786431, 19, 0, 720896, 19, 0, 720897, 19, 0, 720898, 19, 0, 720899, 19, 0, 720900, 19, 0, 720901, 19, 0, 720902, 19, 0, 851963, 19, 0, 851964, 19, 0, 851965, 19, 0, 851966, 19, 0, 851967, 19, 0, 786432, 19, 0, 786433, 19, 0, 786434, 19, 0, 786435, 19, 0, 917502, 19, 0, 917503, 19, 0, 851968, 19, 0, 983038, 19, 0, 983039, 19, 0, 917504, 19, 0, 1048574, 19, 0, 1048575, 19, 0, 983040, 19, 0 )
 
 [node name="Grass Map" type="TileMap" parent="YSort/Floor"]
 modulate = Color( 1, 0.403922, 0, 0.341176 )
@@ -738,6 +782,7 @@ format = 1
 tile_data = PoolIntArray( -655366, 13, 0, -655358, 13, 0, -393220, 13, 0, -262136, 13, 0, -131078, 13, 0, -196600, 12, 0, 262138, 12, 0, 196613, 12, 0, 327689, 13, 0, 524287, 13, 0 )
 
 [node name="Flower Map" type="TileMap" parent="YSort/Floor"]
+visible = false
 modulate = Color( 0.988235, 0.988235, 0.996078, 0.627451 )
 mode = 1
 tile_set = SubResource( 5 )
@@ -771,32 +816,143 @@ height = 28.0
 depth_test_offset = Vector3( 0, 500, 0 )
 preview_collision_box = false
 
+[node name="Box4" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
+position = Vector2( -196, -194 )
+__meta__ = {
+"_editor_description_": ""
+}
+tile_size = Vector2( 62, 30 )
+grid_size = Vector2( 0.76, 0.77 )
+texture = ExtResource( 22 )
+texture_scale = Vector2( 0.82, 0.82 )
+texture_offset = Vector2( 0, 3 )
+height = 35.0
+depth_test_offset = Vector3( 0, 500, 0 )
+preview_collision_box = false
+
+[node name="S Ledge2" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
+position = Vector2( -261, -132 )
+__meta__ = {
+"_editor_description_": ""
+}
+tile_size = Vector2( 64, 27 )
+grid_size = Vector2( 2, 1.9 )
+texture = ExtResource( 24 )
+texture_scale = Vector2( 0.95, 0.95 )
+texture_offset = Vector2( 0, 13 )
+height = 65.0
+preview_collision_box = false
+
+[node name="M Ledge2" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
+position = Vector2( -320, -96 )
+__meta__ = {
+"_editor_description_": ""
+}
+tile_size = Vector2( 64, 27 )
+grid_size = Vector2( 2.45, 2.3 )
+texture = ExtResource( 25 )
+texture_scale = Vector2( 0.97, 0.95 )
+texture_offset = Vector2( -2, 22 )
+height = 90.0
+preview_collision_box = false
+
+[node name="Box3" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
+position = Vector2( -357, -115 )
+__meta__ = {
+"_editor_description_": ""
+}
+tile_size = Vector2( 62, 30 )
+grid_size = Vector2( 0.76, 0.77 )
+texture = ExtResource( 22 )
+texture_scale = Vector2( 0.82, 0.82 )
+texture_offset = Vector2( 0, 3 )
+height = 35.0
+floor_height = 90.0
+depth_test_offset = Vector3( 0, 500, 0 )
+preview_collision_box = false
+
+[node name="Box6" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
+position = Vector2( -332, -100 )
+__meta__ = {
+"_editor_description_": ""
+}
+tile_size = Vector2( 62, 30 )
+grid_size = Vector2( 0.76, 0.77 )
+texture = ExtResource( 22 )
+texture_scale = Vector2( 0.82, 0.82 )
+texture_offset = Vector2( 0, 3 )
+height = 35.0
+floor_height = 90.0
+depth_test_offset = Vector3( 0, 500, 0 )
+preview_collision_box = false
+
+[node name="Box5" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
+position = Vector2( -356, -107 )
+__meta__ = {
+"_editor_description_": ""
+}
+tile_size = Vector2( 62, 30 )
+grid_size = Vector2( 0.76, 0.77 )
+texture = ExtResource( 22 )
+texture_scale = Vector2( 0.82, 0.82 )
+texture_offset = Vector2( 0, 3 )
+height = 35.0
+floor_height = 125.0
+depth_test_offset = Vector3( 0, 500, 0 )
+preview_collision_box = false
+
 [node name="L Ledge" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
-position = Vector2( -11, -197 )
+position = Vector2( -456, -55 )
 __meta__ = {
 "_editor_description_": ""
 }
 tile_size = Vector2( 100, 35 )
-grid_size = Vector2( 2.45, 1.9 )
+grid_size = Vector2( 2, 2.1 )
 texture = ExtResource( 17 )
-texture_offset = Vector2( -1, 8 )
+texture_offset = Vector2( 0, 9 )
 height = 110.0
 preview_collision_box = false
 
 [node name="L Ledge2" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
-position = Vector2( -8, -288 )
+position = Vector2( -456, -33 )
 __meta__ = {
 "_editor_description_": ""
 }
 tile_size = Vector2( 100, 35 )
-grid_size = Vector2( 2.45, 1.9 )
+grid_size = Vector2( 2, 2.1 )
 texture = ExtResource( 17 )
-texture_offset = Vector2( -1, 8 )
+texture_offset = Vector2( 0, 9 )
+height = 110.0
+floor_height = 110.0
+preview_collision_box = false
+
+[node name="L Ledge3" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
+position = Vector2( 82, -249 )
+__meta__ = {
+"_editor_description_": ""
+}
+tile_size = Vector2( 100, 35 )
+grid_size = Vector2( 2, 2.1 )
+texture = ExtResource( 17 )
+texture_offset = Vector2( 0, 9 )
 height = 110.0
 preview_collision_box = false
 
+[node name="L Ledge4" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
+position = Vector2( 82, -227 )
+__meta__ = {
+"_editor_description_": ""
+}
+tile_size = Vector2( 100, 35 )
+grid_size = Vector2( 2, 2.1 )
+texture = ExtResource( 17 )
+texture_offset = Vector2( 0, 9 )
+height = 110.0
+floor_height = 110.0
+preview_collision_box = false
+
 [node name="M Ledge" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
-position = Vector2( -118, -190 )
+position = Vector2( -19, -219 )
 __meta__ = {
 "_editor_description_": ""
 }
@@ -809,7 +965,7 @@ height = 90.0
 preview_collision_box = false
 
 [node name="S Ledge" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
-position = Vector2( -192, -163 )
+position = Vector2( -101, -194 )
 __meta__ = {
 "_editor_description_": ""
 }
@@ -822,7 +978,7 @@ height = 65.0
 preview_collision_box = false
 
 [node name="Box2" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
-position = Vector2( -129, -317 )
+position = Vector2( 23, -239 )
 __meta__ = {
 "_editor_description_": ""
 }
@@ -832,8 +988,76 @@ texture = ExtResource( 22 )
 texture_scale = Vector2( 0.82, 0.82 )
 texture_offset = Vector2( 0, 3 )
 height = 28.0
+floor_height = 90.0
+depth_test_offset = Vector3( 0, 500, 0 )
+
+[node name="Plant_B" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
+modulate = Color( 1, 0.996078, 0.984314, 1 )
+position = Vector2( -25, 94 )
+__meta__ = {
+"_editor_description_": ""
+}
+tile_size = Vector2( 62, 30 )
+grid_size = Vector2( 0.76, 0.77 )
+texture = ExtResource( 42 )
+texture_scale = Vector2( 0.9, 0.9 )
+texture_offset = Vector2( 0, 3 )
+height = 500.0
 depth_test_offset = Vector3( 0, 500, 0 )
 preview_collision_box = false
+
+[node name="Plant_C" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
+modulate = Color( 0.988235, 0.964706, 0.988235, 1 )
+position = Vector2( 43, -228 )
+__meta__ = {
+"_editor_description_": ""
+}
+tile_size = Vector2( 62, 30 )
+grid_size = Vector2( 0.76, 0.77 )
+texture = ExtResource( 39 )
+texture_scale = Vector2( 0.9, 0.9 )
+texture_offset = Vector2( 0, 3 )
+height = 500.0
+depth_test_offset = Vector3( 0, 500, 0 )
+preview_collision_box = false
+
+[node name="Plant_A" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
+position = Vector2( -509, -23 )
+__meta__ = {
+"_editor_description_": ""
+}
+tile_size = Vector2( 62, 30 )
+grid_size = Vector2( 0.76, 0.77 )
+texture = ExtResource( 40 )
+texture_scale = Vector2( 0.9, 0.95 )
+texture_offset = Vector2( 0, 3 )
+height = 500.0
+depth_test_offset = Vector3( 0, 500, 0 )
+preview_collision_box = false
+
+[node name="Foliage_A" type="Sprite" parent="YSort/MiddleGround"]
+position = Vector2( 433, -162 )
+rotation = 2.9369
+scale = Vector2( 2.36798, -2.50427 )
+texture = ExtResource( 36 )
+script = ExtResource( 38 )
+depth_test_offset = Vector2( 0, 350 )
+
+[node name="Foliage_C4" type="Sprite" parent="YSort/MiddleGround"]
+modulate = Color( 1, 0.988235, 0.968627, 1 )
+position = Vector2( -159, 309 )
+scale = Vector2( 2.5, 2.5 )
+texture = ExtResource( 37 )
+script = ExtResource( 38 )
+
+[node name="Ledge_A" type="Sprite" parent="YSort/MiddleGround"]
+position = Vector2( 467, -9 )
+rotation = 3.14159
+scale = Vector2( 2.00788, -2.11762 )
+texture = ExtResource( 27 )
+flip_h = true
+script = ExtResource( 38 )
+depth_test_offset = Vector2( 0, 250 )
 
 [node name="Foreground" type="Node2D" parent="YSort"]
 z_index = 20
@@ -868,18 +1092,18 @@ door_name = "KugiCanyon2_KugiCanyon1"
 direction = Vector2( -1, -1 )
 height = 40
 
-[node name="KugiCanyon2" parent="." instance=ExtResource( 45 )]
+[node name="DoorA" parent="." instance=ExtResource( 45 )]
 position = Vector2( 142, -253 )
 script = ExtResource( 10 )
 target_scene = "res://Areas/Kugi Canyon/Kugi Canyon 2.tscn"
 exit_name = "KugiCanyon1_KugiCanyon2"
 height = 40.0
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="KugiCanyon2"]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="DoorA"]
 position = Vector2( 177, -31 )
 polygon = PoolVector2Array( 27, -45, 103, -19, 76, -8, 2, -37 )
 
-[node name="PivotTown3" parent="." instance=ExtResource( 45 )]
+[node name="DoorB" parent="." instance=ExtResource( 45 )]
 position = Vector2( -363, -29 )
 rotation = 0.0231584
 script = ExtResource( 10 )
@@ -887,16 +1111,16 @@ target_scene = "res://Areas/Pivot Town/Pivot Town 3.tscn"
 exit_name = "KugiCanyon1_PivotTown3"
 height = 110.0
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="PivotTown3"]
-position = Vector2( -0.185272, -7.99784 )
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="DoorB"]
+position = Vector2( -120.59, 191.844 )
 polygon = PoolVector2Array( -57.4479, -18.6747, 78.1835, 50.203, 66.3025, 55.4796, -31.2505, 32.7324, -70.3518, -14.3748 )
 
 [node name="PresentBase" parent="." instance=ExtResource( 46 )]
-position = Vector2( -543, -296 )
-item_name = "Marbles"
+position = Vector2( -463, -263 )
+item_name = "Bounty Herb"
 marbles_amount = 300
-floor_height = 100.0
-shadow_color = Color( 0.54, 0.3078, 0.3078, 1 )
+floor_height = 220.0
+shadow_color = Color( 0.35, 0.154, 0.160533, 1 )
 
 [node name="Camera2D" type="Camera2D" parent="."]
 pause_mode = 2
