@@ -710,7 +710,7 @@ script = ExtResource( 11 )
 z_index = -20
 
 [node name="TealBckgd" type="Sprite" parent="YSort/Background"]
-position = Vector2( -3, -124 )
+position = Vector2( 5, -124 )
 scale = Vector2( -1.04078, 0.751396 )
 texture = ExtResource( 2 )
 
@@ -811,8 +811,7 @@ tile_size = Vector2( 62, 30 )
 grid_size = Vector2( 0.76, 0.77 )
 texture = ExtResource( 22 )
 texture_scale = Vector2( 0.82, 0.82 )
-texture_offset = Vector2( 0, 3 )
-height = 28.0
+height = 40.0
 depth_test_offset = Vector3( 0, 500, 0 )
 preview_collision_box = false
 
@@ -825,10 +824,8 @@ tile_size = Vector2( 62, 30 )
 grid_size = Vector2( 0.76, 0.77 )
 texture = ExtResource( 22 )
 texture_scale = Vector2( 0.82, 0.82 )
-texture_offset = Vector2( 0, 3 )
-height = 35.0
+height = 40.0
 depth_test_offset = Vector3( 0, 500, 0 )
-preview_collision_box = false
 
 [node name="S Ledge2" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
 position = Vector2( -261, -132 )
@@ -853,11 +850,11 @@ grid_size = Vector2( 2.45, 2.3 )
 texture = ExtResource( 25 )
 texture_scale = Vector2( 0.97, 0.95 )
 texture_offset = Vector2( -2, 22 )
-height = 90.0
+height = 100.0
 preview_collision_box = false
 
 [node name="Box3" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
-position = Vector2( -357, -115 )
+position = Vector2( -353, -98 )
 __meta__ = {
 "_editor_description_": ""
 }
@@ -865,14 +862,13 @@ tile_size = Vector2( 62, 30 )
 grid_size = Vector2( 0.76, 0.77 )
 texture = ExtResource( 22 )
 texture_scale = Vector2( 0.82, 0.82 )
-texture_offset = Vector2( 0, 3 )
-height = 35.0
-floor_height = 90.0
+height = 40.0
+floor_height = 100.0
 depth_test_offset = Vector3( 0, 500, 0 )
 preview_collision_box = false
 
 [node name="Box6" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
-position = Vector2( -332, -100 )
+position = Vector2( -328, -83 )
 __meta__ = {
 "_editor_description_": ""
 }
@@ -880,14 +876,13 @@ tile_size = Vector2( 62, 30 )
 grid_size = Vector2( 0.76, 0.77 )
 texture = ExtResource( 22 )
 texture_scale = Vector2( 0.82, 0.82 )
-texture_offset = Vector2( 0, 3 )
-height = 35.0
-floor_height = 90.0
+height = 40.0
+floor_height = 100.0
 depth_test_offset = Vector3( 0, 500, 0 )
 preview_collision_box = false
 
 [node name="Box5" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
-position = Vector2( -356, -107 )
+position = Vector2( -352, -85 )
 __meta__ = {
 "_editor_description_": ""
 }
@@ -895,9 +890,8 @@ tile_size = Vector2( 62, 30 )
 grid_size = Vector2( 0.76, 0.77 )
 texture = ExtResource( 22 )
 texture_scale = Vector2( 0.82, 0.82 )
-texture_offset = Vector2( 0, 3 )
-height = 35.0
-floor_height = 125.0
+height = 40.0
+floor_height = 140.0
 depth_test_offset = Vector3( 0, 500, 0 )
 preview_collision_box = false
 
@@ -924,7 +918,6 @@ texture = ExtResource( 17 )
 texture_offset = Vector2( 0, 9 )
 height = 110.0
 floor_height = 110.0
-preview_collision_box = false
 
 [node name="L Ledge3" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
 position = Vector2( 82, -249 )
@@ -951,6 +944,31 @@ height = 110.0
 floor_height = 110.0
 preview_collision_box = false
 
+[node name="L Ledge5" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
+position = Vector2( 142, 122 )
+__meta__ = {
+"_editor_description_": ""
+}
+tile_size = Vector2( 100, 35 )
+grid_size = Vector2( 2, 2.1 )
+texture = ExtResource( 17 )
+texture_offset = Vector2( 0, 9 )
+height = 110.0
+preview_collision_box = false
+
+[node name="L Ledge6" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
+position = Vector2( 142, 144 )
+__meta__ = {
+"_editor_description_": ""
+}
+tile_size = Vector2( 100, 35 )
+grid_size = Vector2( 2, 2.1 )
+texture = ExtResource( 17 )
+texture_offset = Vector2( 0, 9 )
+height = 110.0
+floor_height = 110.0
+preview_collision_box = false
+
 [node name="M Ledge" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
 position = Vector2( -19, -219 )
 __meta__ = {
@@ -961,7 +979,7 @@ grid_size = Vector2( 2.45, 2.3 )
 texture = ExtResource( 25 )
 texture_scale = Vector2( 0.97, 0.95 )
 texture_offset = Vector2( -2, 22 )
-height = 90.0
+height = 100.0
 preview_collision_box = false
 
 [node name="S Ledge" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
@@ -978,7 +996,7 @@ height = 65.0
 preview_collision_box = false
 
 [node name="Box2" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
-position = Vector2( 23, -239 )
+position = Vector2( 21, -227 )
 __meta__ = {
 "_editor_description_": ""
 }
@@ -986,10 +1004,10 @@ tile_size = Vector2( 62, 30 )
 grid_size = Vector2( 0.76, 0.77 )
 texture = ExtResource( 22 )
 texture_scale = Vector2( 0.82, 0.82 )
-texture_offset = Vector2( 0, 3 )
-height = 28.0
-floor_height = 90.0
+height = 40.0
+floor_height = 100.0
 depth_test_offset = Vector3( 0, 500, 0 )
+preview_collision_box = false
 
 [node name="Plant_B" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
 modulate = Color( 1, 0.996078, 0.984314, 1 )
@@ -1003,6 +1021,22 @@ texture = ExtResource( 42 )
 texture_scale = Vector2( 0.9, 0.9 )
 texture_offset = Vector2( 0, 3 )
 height = 500.0
+depth_test_offset = Vector3( 0, 500, 0 )
+preview_collision_box = false
+
+[node name="Plant_B2" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
+modulate = Color( 1, 0.996078, 0.984314, 1 )
+position = Vector2( 173, 121 )
+__meta__ = {
+"_editor_description_": ""
+}
+tile_size = Vector2( 62, 30 )
+grid_size = Vector2( 0.76, 0.77 )
+texture = ExtResource( 42 )
+texture_scale = Vector2( 0.9, 0.9 )
+texture_offset = Vector2( 0, 3 )
+height = 500.0
+floor_height = 220.0
 depth_test_offset = Vector3( 0, 500, 0 )
 preview_collision_box = false
 
@@ -1035,6 +1069,21 @@ height = 500.0
 depth_test_offset = Vector3( 0, 500, 0 )
 preview_collision_box = false
 
+[node name="Plant_A2" parent="YSort/MiddleGround" instance=ExtResource( 9 )]
+position = Vector2( 105, 148 )
+__meta__ = {
+"_editor_description_": ""
+}
+tile_size = Vector2( 62, 30 )
+grid_size = Vector2( 0.76, 0.77 )
+texture = ExtResource( 40 )
+texture_scale = Vector2( 0.9, 0.95 )
+texture_offset = Vector2( 0, 3 )
+height = 500.0
+floor_height = 220.0
+depth_test_offset = Vector3( 0, 500, 0 )
+preview_collision_box = false
+
 [node name="Foliage_A" type="Sprite" parent="YSort/MiddleGround"]
 position = Vector2( 433, -162 )
 rotation = 2.9369
@@ -1063,22 +1112,12 @@ depth_test_offset = Vector2( 0, 250 )
 z_index = 20
 
 [node name="CollisionRoot" type="Node2D" parent="."]
-visible = false
 
 [node name="Navmesh2" parent="CollisionRoot" instance=ExtResource( 43 )]
+visible = false
 
 [node name="NavmeshLayer" parent="CollisionRoot/Navmesh2" instance=ExtResource( 41 )]
-polygon = PoolVector2Array( -377, -70, -400, -82, -373, -93, -403, -103, -346, -124, -376, -136, -312, -156, -296, -167, -293, -180, -207, -211, -158, -213, -146, -221, -143, -229, -98, -250, -28, -273, 13, -265, 29, -261, 63, -270, 149, -241, 327, -175, 402, -151, 375, -136, 401, -126, 376, -115, 403, -103, 378, -93, 404, -84, 377, -72, 404, -59, 378, -48, 406, -38, 377, -27, 405, -15, 30, 118, 1, 108, -32, 118, -111, 88, -404, -60 )
-
-[node name="NavmeshLayer2" parent="CollisionRoot/Navmesh2" instance=ExtResource( 41 )]
-position = Vector2( -174, 94 )
-polygon = PoolVector2Array( -263, -147, -56, -211, 93, -148, -124, -67, -221, -92 )
-height = 110.0
-
-[node name="NavmeshLayer3" parent="CollisionRoot/Navmesh2" instance=ExtResource( 41 )]
-position = Vector2( 360, -123 )
-polygon = PoolVector2Array( -271, -142, -88, -207, -50, -194, -12, -206, 61, -180, 28, -166, 61, -154, -124, -86 )
-height = 40.0
+polygon = PoolVector2Array( -354, -121, -147, -214, 122, -324, 270, -278, 373, -309, 452, -285, 357, -244, 507, -195, 486, -181, 511, -171, 482, -159, 513, -148, 404, -59, 407, -2, 23, 135, -147, 197, -244, 167, -280, 179, -378, 143, -469, 181, -556, 148, -464, 117, -545, 83, -519, 75, -549, 61, -523, 54, -552, 39, -521, 30, -553, 17, -527, 9, -555, -5, -524, -12, -552, -27, -514, -40, -550, -50, -520, -62, -550, -68 )
 
 [node name="PlayerSpawnFromCherryTrail1" parent="CollisionRoot" instance=ExtResource( 47 )]
 position = Vector2( -283, -34 )
