@@ -1296,7 +1296,7 @@ alt_chance = 50
 alternate = true
 
 [node name="Tiles6" type="TileMap" parent="YSort"]
-modulate = Color( 0.960784, 0.992157, 0.992157, 1 )
+modulate = Color( 0.97, 1, 1, 1 )
 position = Vector2( 1286, 186 )
 mode = 1
 tile_set = SubResource( 4 )
@@ -1308,7 +1308,7 @@ script = ExtResource( 51 )
 height = 485.0
 
 [node name="Tiles5" type="TileMap" parent="YSort"]
-modulate = Color( 0.960784, 0.992157, 0.992157, 1 )
+modulate = Color( 0.97, 1, 1, 1 )
 position = Vector2( 1286, 181 )
 mode = 1
 tile_set = SubResource( 4 )
@@ -1320,7 +1320,7 @@ script = ExtResource( 51 )
 height = 485.0
 
 [node name="Tiles4" type="TileMap" parent="YSort"]
-modulate = Color( 0.960784, 0.992157, 0.992157, 1 )
+modulate = Color( 0.97, 1, 1, 1 )
 position = Vector2( 1286, 174 )
 mode = 1
 tile_set = SubResource( 4 )

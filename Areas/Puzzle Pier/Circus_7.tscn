@@ -786,7 +786,7 @@ script = ExtResource( 58 )
 height = 200.0
 
 [node name="Tiles3" type="TileMap" parent="YSort/Floor"]
-modulate = Color( 0.960784, 0.992157, 0.992157, 1 )
+modulate = Color( 0.97, 1, 1, 1 )
 position = Vector2( -55.5, 57.5 )
 z_index = -5
 mode = 1
@@ -799,7 +799,7 @@ script = ExtResource( 56 )
 height = 170.0
 
 [node name="Tiles2" type="TileMap" parent="YSort/Floor"]
-modulate = Color( 0.960784, 0.992157, 0.992157, 1 )
+modulate = Color( 0.97, 1, 1, 1 )
 position = Vector2( -55.5, 49.5 )
 z_index = -5
 mode = 1
@@ -812,7 +812,7 @@ script = ExtResource( 56 )
 height = 170.0
 
 [node name="Tiles" type="TileMap" parent="YSort/Floor"]
-modulate = Color( 0.960784, 0.992157, 0.992157, 1 )
+modulate = Color( 0.97, 1, 1, 1 )
 position = Vector2( -55.5, 41.5 )
 z_index = -5
 mode = 1
