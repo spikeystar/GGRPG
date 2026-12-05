@@ -1227,16 +1227,16 @@ texture = ExtResource( 28 )
 
 [node name="PalmTreeA11" type="Sprite" parent="YSort/Background"]
 self_modulate = Color( 0.968627, 0.945098, 0.988235, 1 )
-position = Vector2( -113, -701 )
+position = Vector2( -144, -682 )
 rotation = 0.126206
-scale = Vector2( 1.22276, 1.43655 )
+scale = Vector2( 1.33252, 1.498 )
 texture = ExtResource( 68 )
 flip_h = true
 
 [node name="HillA5" type="Sprite" parent="YSort/Background"]
-position = Vector2( -895, -372 )
-rotation = -0.0532831
-scale = Vector2( 1.65144, 1.61945 )
+position = Vector2( -1023, -404 )
+rotation = 0.0321365
+scale = Vector2( 1.96504, 2.05951 )
 texture = ExtResource( 120 )
 flip_h = true
 
@@ -1287,9 +1287,9 @@ scale = Vector2( 1.8736, 2.01251 )
 texture = ExtResource( 119 )
 
 [node name="HillB4" type="Sprite" parent="YSort/Background"]
-position = Vector2( -282, -651 )
-rotation = -0.117607
-scale = Vector2( 1.8736, 2.01251 )
+position = Vector2( -289.999, -667.256 )
+rotation = -0.000884261
+scale = Vector2( 2.0166, 2.22167 )
 texture = ExtResource( 119 )
 
 [node name="HillB7" type="Sprite" parent="YSort/Background"]

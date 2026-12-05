@@ -35,7 +35,7 @@ var Suzy_Spells : Array = []
 var Damien_Spells : Array = []
 
 func _ready():
-	marbles = 5000
+	#marbles = 5000
 	
 	add_item_name = "Yummy Cake"
 	add_item()
@@ -74,18 +74,18 @@ func _ready():
 	#add_trinket_name = "Gold Earring"
 	#add_trinket()	
 	
-	add_item_name = "Spikey Bomb"
-	add_item()	
-	add_item_name = "Power Drill"
-	add_item()	
-	add_item_name = "Blister Grenade"
-	add_item()	
-	add_item_name = "Faulty Amp"
-	add_item()	
-	add_item_name = "Strange Perfume"
-	add_item()	
-	add_item_name = "Jinx Doll"
-	add_item()	
+	#add_item_name = "Spikey Bomb"
+	#add_item()	
+	#add_item_name = "Power Drill"
+	#add_item()	
+	#add_item_name = "Blister Grenade"
+	#add_item()	
+	#add_item_name = "Faulty Amp"
+	#add_item()	
+	#add_item_name = "Strange Perfume"
+	#add_item()	
+	#add_item_name = "Jinx Doll"
+	#add_item()	
 
 		
 func add_item():

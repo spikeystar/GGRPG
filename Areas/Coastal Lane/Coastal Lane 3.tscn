@@ -1701,7 +1701,7 @@ position = Vector2( -201, -190 )
 polygon = PoolVector2Array( 849, -131, 961, -90, 1012, -81, 1097, -99, 1199, -141, 1233, -183, 1213, -193, 1093, -145, 1055, -138, 973, -142, 865, -183, 728, -235, 812, -271, 894, -298, 848, -320, 704, -270, 680, -247, 692, -191 )
 
 [node name="Parasailor" parent="." instance=ExtResource( 58 )]
-position = Vector2( -63, -324 )
+position = Vector2( -116, -223 )
 target_scene = ExtResource( 61 )
 alt_scene = ExtResource( 61 )
 

@@ -951,9 +951,9 @@ script = ExtResource( 1 )
 depth_test_offset = Vector2( 0, 10 )
 
 [node name="Aloe" type="Sprite" parent="YSort/Foreground"]
-position = Vector2( -400, -22 )
+position = Vector2( -511, 3 )
 rotation = 0.0643884
-scale = Vector2( 2.01031, 2.13507 )
+scale = Vector2( 2.07839, 2.25531 )
 texture = ExtResource( 41 )
 script = ExtResource( 1 )
 depth_test_offset = Vector2( 0, 320 )
