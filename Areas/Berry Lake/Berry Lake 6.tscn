@@ -67,9 +67,9 @@
 [ext_resource path="res://Areas/Berry Lake/Berry Lake BA 6.tscn" type="PackedScene" id=65]
 [ext_resource path="res://Areas/Berry Lake/Berry Lake BA 15.tscn" type="PackedScene" id=66]
 
-[sub_resource type="StreamTexture" id=4]
+[sub_resource type="StreamTexture" id=10]
 
-[sub_resource type="StreamTexture" id=5]
+[sub_resource type="StreamTexture" id=11]
 
 [sub_resource type="TileSet" id=9]
 7/name = "Grass Tile.png 7"
@@ -115,7 +115,7 @@
 9/shapes = [  ]
 9/z_index = 0
 10/name = "White Flower Tile A.png 10"
-10/texture = SubResource( 4 )
+10/texture = SubResource( 10 )
 10/tex_offset = Vector2( 0, 0 )
 10/modulate = Color( 1, 1, 1, 1 )
 10/region = Rect2( 0, 0, 64, 32 )
@@ -129,7 +129,7 @@
 10/shapes = [  ]
 10/z_index = 0
 11/name = "White Flower Tile B.png 11"
-11/texture = SubResource( 5 )
+11/texture = SubResource( 11 )
 11/tex_offset = Vector2( 0, 0 )
 11/modulate = Color( 1, 1, 1, 1 )
 11/region = Rect2( 0, 0, 64, 32 )
